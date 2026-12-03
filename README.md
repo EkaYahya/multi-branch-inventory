@@ -2,6 +2,30 @@
 
 Demo inventaris untuk satu gudang pusat dan dua cabang. Staf cabang mengajukan dan menerima transfer untuk cabangnya. Admin gudang mengelola persetujuan dan pengiriman untuk kedua cabang. Frontend menggunakan Next.js, TypeScript, dan Tailwind CSS. REST API menggunakan Go dan PostgreSQL.
 
+## Tampilan aplikasi
+
+### Stok Gudang Pusat
+
+![Tabel stok Gudang Pusat yang membedakan stok fisik, cadangan, dan tersedia](docs/screenshots/stok-gudang.png)
+
+### Detail transfer
+
+![Detail transfer TRF-0001 dengan riwayat dari pengajuan hingga penerimaan dan tabel mutasi stok](docs/screenshots/detail-transfer.png)
+
+<details>
+<summary>Layar masuk, daftar transfer, dan tampilan ponsel</summary>
+
+![Layar masuk Lintas Stok dengan pilihan tiga akun demo](docs/screenshots/masuk.png)
+
+![Daftar transfer Admin Gudang dengan filter cabang tujuan dan status](docs/screenshots/daftar-transfer.png)
+
+<p>
+  <img src="docs/screenshots/stok-ponsel.png" alt="Tabel stok Cabang Bandung di ponsel" width="260">
+  <img src="docs/screenshots/transfer-ponsel.png" alt="Daftar transfer Cabang Bandung di ponsel" width="260">
+</p>
+
+</details>
+
 ## Jalankan demo
 
 Jalankan perintah berikut dari root proyek setelah memasang Docker dan Docker Compose v2.
