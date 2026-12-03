@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.local-runtime/
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+/backend/inventory-api
+/backend/inventory-api.exe
+/backend/test.exe
